@@ -1,0 +1,3 @@
+# Runtime requires Python standard library + SQLite3 only (no third-party packages).
+# For building Windows standalone executables, install PyInstaller separately:
+#   py -m pip install pyinstaller

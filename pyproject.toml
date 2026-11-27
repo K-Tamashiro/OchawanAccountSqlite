@@ -1,0 +1,6 @@
+[project]
+name = "ochawan-account-sqlite"
+version = "1.0.0"
+description = "お茶碗勘定 (Ochawan Account) - Standalone SQLite3 Annual Calendar Expense, Subscription & Invoice App"
+requires-python = ">=3.9"
+dependencies = []

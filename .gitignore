@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+dist/
+build/OchawanAccount/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+local_data/
+.env
+.DS_Store
+Thumbs.db
